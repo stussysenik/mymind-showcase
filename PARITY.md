@@ -17,7 +17,7 @@ Legend: ✅ complete · 🟡 partial · ⬜ missing · 🔵 N/A for stack
 | Serendipity | ✅ | ✅ | ⬜ | ✅ |
 | Settings / theme | ✅ | ✅ | ⬜ | ✅ |
 | Auth + guest mode | ✅ | 🟡 | ⬜ | 🟡 |
-| **UX: GSAP step-feedback (every action)** | 🔄 | 🔄 | 🔄 | ✅ |
+| **UX: GSAP step-feedback (every action)** | 🔄 | ✅¹ | 🔄 | ✅ |
 | **2D canvas engine** | 🔄 | ✅ | 🔄 | ✅ |
 | **WebGL layer** | 🔄 | ✅ | ⬜ | ✅ |
 | **Force-directed knowledge graph** | 🔄 | ✅ | 🟡 | ✅ |
@@ -38,3 +38,6 @@ Next.js `3737` · Nuxt `3838` · Laravel `8000` (Vite 5173) · Redwood `5173`
 - Redwood → `stussysenik/redwoodjs-mymind-clone-web`
 - Nuxt → `stussysenik/nuxt-mymind-clone-web`
 - Coordinator → `stussysenik/mymind-showcase`
+
+¹ Laravel step-feedback on branch `feat/gsap-step-feedback` (5 mutations wired:
+save, inline-edit, archive, delete, restore). Build verified. Merge after review.
