@@ -1,21 +1,21 @@
 # Tasks — Multi-Framework Showcase Bootstrap
 
 ## 1. Coordinator & Repo Isolation
-- [ ] 1.1 Create `mymind-showcase` coordinator repo with OpenSpec (this repo)
-- [ ] 1.2 Rename Laravel folder `redwood-mymind-clone-web` → `laravel-mymind-clone-web` (preserve history)
-- [ ] 1.3 Repoint Laravel `origin` → new private `laravel-mymind-clone-web`; keep old remote as `legacy`
-- [ ] 1.4 Scaffold real RedwoodSDK app at `redwood-mymind-clone-web` (git init, main)
-- [ ] 1.5 Create private GitHub remotes for nuxt, laravel, redwood (as `redwoodjs-*`), showcase
-- [ ] 1.6 Verify Next.js canonical remains untouched (remote + history intact)
+- [x] 1.1 Create `mymind-showcase` coordinator repo with OpenSpec (this repo)
+- [x] 1.2 Rename Laravel folder `redwood-mymind-clone-web` → `laravel-mymind-clone-web` (preserve history)
+- [x] 1.3 Repoint Laravel `origin` → new private `laravel-mymind-clone-web`; keep old remote as `legacy`
+- [x] 1.4 Scaffold real RedwoodSDK app at `redwood-mymind-clone-web` (git init, main)
+- [x] 1.5 Create private GitHub remotes for nuxt, laravel, redwood (as `redwoodjs-*`), showcase
+- [x] 1.6 Verify Next.js canonical remains untouched (remote + history intact)
 
 ## 2. Env Propagation & Schema
-- [ ] 2.1 Define canonical secret set from Next.js `.env.local` (names only)
-- [ ] 2.2 Generate `.env`/`.env.local` + `.env.example` per variant with correct prefixes
-- [ ] 2.3 Copy `supabase/schema.sql` verbatim into each variant; checksum-verify
+- [x] 2.1 Define canonical secret set from Next.js `.env.local` (names only)
+- [x] 2.2 Generate `.env`/`.env.local` + `.env.example` per variant with correct prefixes
+- [x] 2.3 Copy `supabase/schema.sql` verbatim into each variant; checksum-verify
 - [ ] 2.4 Confirm every variant connects to Supabase (smoke query)
 
 ## 3. Cross-Cutting UX Contract (shared reference)
-- [ ] 3.1 Write reference step state machine doc in coordinator (`docs/ux-step-contract.md`)
+- [x] 3.1 Write reference step state machine doc in coordinator (`docs/ux-step-contract.md`)
 - [ ] 3.2 Nuxt: GSAP composable `useStepFeedback` + visual step component
 - [ ] 3.3 Redwood: GSAP `useStepFeedback` hook + step component
 - [ ] 3.4 Laravel (React/Inertia): GSAP hook + step component
@@ -52,9 +52,9 @@
 - [ ] 7.3 Confirm canvas/WebGL layer parity (has WebGPU; add WebGL fallback path)
 
 ## 8. Comparison Harness
-- [ ] 8.1 `PARITY.md` matrix (variant × feature, live status)
-- [ ] 8.2 `scripts/launch-all.sh` — start every variant on its port, skip missing
-- [ ] 8.3 `BUILD-LOG.md` — append progress each unit for overnight resume
+- [x] 8.1 `PARITY.md` matrix (variant × feature, live status)
+- [x] 8.2 `scripts/launch-all.sh` — start every variant on its port, skip missing
+- [x] 8.3 `BUILD-LOG.md` — append progress each unit for overnight resume
 - [ ] 8.4 Coordinator README linking all four variants + how to compare
 
 ## 9. Validation
