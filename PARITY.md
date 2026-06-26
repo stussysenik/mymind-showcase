@@ -17,10 +17,10 @@ Legend: ✅ complete · 🟡 partial · ⬜ missing · 🔵 N/A for stack
 | Serendipity | ✅ | ✅ | ⬜ | ✅ |
 | Settings / theme | ✅ | ✅ | ⬜ | ✅ |
 | Auth + guest mode | ✅ | 🟡 | 🟡 | 🟡 |
-| **UX: GSAP step-feedback (every action)** | 🔄 | ✅¹ | ✅ | ✅ |
-| **2D canvas engine** | 🔄 | ✅ | ✅ | ✅ |
-| **WebGL layer** | 🔄 | ✅ | ⬜³ | ✅ |
-| **Force-directed knowledge graph** | 🔄 | ✅ | ✅² | ✅ |
+| **UX: GSAP step-feedback (every action)** | ✅⁴ | ✅¹ | ✅ | ✅ |
+| **2D canvas engine** | ✅⁴ | ✅ | ✅ | ✅ |
+| **WebGL layer** | ✅⁴ | ✅ | ⬜³ | ✅ |
+| **Force-directed knowledge graph** | ✅⁴ | ✅ | ✅² | ✅ |
 | Semantic search / similar (pgvector) | ✅ | ✅ | ⬜ | ⬜ |
 | Real-time enrichment progress | 🟡 | ✅ | ⬜ | ⬜ |
 | Scrape + screenshot | ✅ | ✅ | ⬜ | ⬜ |
@@ -46,3 +46,15 @@ save, inline-edit, archive, delete, restore). Build verified. Merge after review
 client-side. Card detail/archive/trash-view handlers exist server-side, not yet
 wired in the UI. Build + dev boot verified against shared Supabase.
 ³ Redwood: pixi.js/three.js deps installed; only canvas2d renderer wired so far.
+
+⁴ Next.js: graph (canvas2d/WebGL/three) + GSAP step-feedback on branch
+`feat/graph-and-step-feedback` (canonical `main` untouched). tsc/eslint/build
+clean. Merge after review.
+
+## Summary (session 1)
+- **Foundation: 100%** — 4 isolated repos + private remotes, identical schema,
+  env propagated, master OpenSpec proposal (validates --strict).
+- **Nuxt: reference variant, on `main`.** Every showcase axis green.
+- **Laravel / Redwood / Next.js:** step-feedback + graph + canvas delivered
+  (Laravel & Next.js on feature branches; Redwood on `main`). All build-verified.
+- **Best working version to evaluate now: Nuxt** (`pnpm dev` → :3838).
