@@ -35,3 +35,29 @@ Newest first. Each entry: what changed, per variant, what remains.
 
 ### Resume point
 Start at Nuxt `useStepFeedback` composable + StepBadge, then Nuxt Tier-1 gaps.
+
+---
+
+## Session 1 — update 2 (Nuxt reference complete; 3 agents parallel)
+
+### Done
+- **Nuxt variant = completed reference** (build verified, booted against real
+  Supabase): GSAP step contract on every mutation (`useStepFeedback` + StepBadge
+  with enrichment sub-steps); 3-renderer knowledge graph (canvas2d/Pixi-WebGL/
+  three-3D) off `/api/graph`; ambient 2D-canvas particle layer on grid; Tier-1
+  (card detail+edit+notes, serendipity w/ keyboard, settings, trash restore,
+  spaces, search, save+optimistic, trash/archive). Pushed to origin/main.
+- **Coordinator**: README, PARITY matrix (Nuxt complete), launch-all, contracts.
+
+### In flight (background agents)
+- **Redwood** (on `main`): full Tier-1 build — Supabase wiring, save+grid+GLM,
+  step contract (React port), canvas2d graph. Verify build/boot.
+- **Next.js** (branch `feat/graph-and-step-feedback`): add force-directed graph
+  (3 renderers) + GSAP step badge retrofit on save/delete. Branch-only, additive.
+- **Laravel** (branch `feat/gsap-step-feedback`): retrofit GSAP step contract +
+  global StepBadge, wired into save/delete. (Already has graph + SSE.)
+
+### Next after agents report
+1. Reconcile each agent's verification; update PARITY.
+2. Nuxt Tier-2 (blocked on embedding key for semantic; realtime progress doable).
+3. Merge Next.js/Laravel branches after review (do NOT auto-merge to main).
