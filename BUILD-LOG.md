@@ -61,3 +61,32 @@ Start at Nuxt `useStepFeedback` composable + StepBadge, then Nuxt Tier-1 gaps.
 1. Reconcile each agent's verification; update PARITY.
 2. Nuxt Tier-2 (blocked on embedding key for semantic; realtime progress doable).
 3. Merge Next.js/Laravel branches after review (do NOT auto-merge to main).
+
+---
+
+## Session 1 — FINAL (all four variants carry the showcase trifecta)
+
+### Delivered & build-verified
+- **Foundation 100%**: 4 isolated repos + private remotes, byte-identical schema,
+  env propagated, OpenSpec master proposal (validates --strict).
+- **Nuxt** (`main`): full reference — step feedback, 3-renderer graph, ambient
+  canvas, Tier-1. ✅ build + live Supabase boot.
+- **Redwood** (`main`): Tier-1 from zero — save/grid/GLM/search, step feedback,
+  canvas2d graph. ✅ build + dev boot + API round-trip. RedwoodSDK env via
+  `.dev.vars` + `cloudflare:workers` binding; CSP relaxed for thumbnails.
+- **Laravel** (branch `feat/gsap-step-feedback`): GSAP step contract on 5
+  mutations + global StepBadge. ✅ vite build. (Already had graph + SSE.)
+- **Next.js** (branch `feat/graph-and-step-feedback`): force-directed graph
+  (canvas2d/WebGL/three) + GSAP step contract. ✅ tsc/eslint/build. `main` untouched.
+
+### Open work (next session)
+- Merge the two review branches into their mains after human review.
+- Redwood: wire pixi/three graph renderers, card detail/archive/trash UI.
+- Nuxt/all: Tier-2 — semantic/similar (needs a 1536-dim embedding key; current
+  ZHIPU embedding dims don't match the schema), realtime enrichment sub-steps,
+  scrape/screenshot, platform-specific cards.
+- Nuxt: real auth wired to per-user data (currently server scopes to 'demo-user').
+
+### Working-dir note
+`mymind-clone-web` and `laravel-mymind-clone-web` are checked out on their feature
+branches (work is pushed + safe). `git checkout main` to return either to mainline.

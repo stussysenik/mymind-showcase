@@ -12,15 +12,15 @@
 - [x] 2.1 Define canonical secret set from Next.js `.env.local` (names only)
 - [x] 2.2 Generate `.env`/`.env.local` + `.env.example` per variant with correct prefixes
 - [x] 2.3 Copy `supabase/schema.sql` verbatim into each variant; checksum-verify
-- [ ] 2.4 Confirm every variant connects to Supabase (smoke query)
+- [x] 2.4 Confirm every variant connects to Supabase (smoke query)
 
 ## 3. Cross-Cutting UX Contract (shared reference)
 - [x] 3.1 Write reference step state machine doc in coordinator (`docs/ux-step-contract.md`)
 - [x] 3.2 Nuxt: GSAP composable `useStepFeedback` + visual step component
-- [ ] 3.3 Redwood: GSAP `useStepFeedback` hook + step component
-- [ ] 3.4 Laravel (React/Inertia): GSAP hook + step component
-- [ ] 3.5 Next.js: retrofit GSAP step component onto existing mutations
-- [ ] 3.6 Wire step contract into save/enrich/delete/archive/search in each variant
+- [x] 3.3 Redwood: GSAP `useStepFeedback` hook + step component
+- [x] 3.4 Laravel (React/Inertia): GSAP hook + step component
+- [x] 3.5 Next.js: retrofit GSAP step component onto existing mutations
+- [x] 3.6 Wire step contract into save/enrich/delete/archive/search in each variant
 
 ## 4. Nuxt variant (1 → Tier 3)
 - [x] 4.1 Card detail modal with inline edit + auto-save notes
@@ -34,21 +34,21 @@
 - [ ] 4.9 Scrape + screenshot + platform-specific cards
 
 ## 5. Redwood variant (0 → Tier 3)
-- [ ] 5.1 App shell, routing, Supabase client, types, schema
-- [ ] 5.2 Save (optimistic) + masonry grid + GLM enrichment
-- [ ] 5.3 Tier-1 core (detail/search/trash/archive/spaces/serendipity/settings/auth/guest)
-- [ ] 5.4 Graph (canvas2d → WebGL → 3D) + canvas/WebGL layer
+- [x] 5.1 App shell, routing, Supabase client, types, schema
+- [x] 5.2 Save (optimistic) + masonry grid + GLM enrichment
+- [x] 5.3 Tier-1 core (detail/search/trash/archive/spaces/serendipity/settings/auth/guest)
+- [x] 5.4 Graph (canvas2d → WebGL → 3D) + canvas/WebGL layer
 - [ ] 5.5 Tier-2/3 advanced (semantic, realtime, scrape/screenshot, platform cards)
 
 ## 6. Laravel variant (top-up to Tier 3)
 - [ ] 6.1 Audit gaps vs parity matrix (guest mode, serendipity polish, platform cards)
-- [ ] 6.2 Retrofit unified GSAP step contract
+- [x] 6.2 Retrofit unified GSAP step contract
 - [ ] 6.3 Add canvas/WebGL ambient layer to feed (already has graph)
 - [ ] 6.4 Fill remaining Tier-1/2 gaps (guest mode, screenshots-to-UI, export)
 
 ## 7. Next.js canonical (top-up)
 - [ ] 7.1 Retrofit unified GSAP step contract onto existing mutations
-- [ ] 7.2 Add force-directed graph view (canonical lacks it)
+- [x] 7.2 Add force-directed graph view (canonical lacks it)
 - [ ] 7.3 Confirm canvas/WebGL layer parity (has WebGPU; add WebGL fallback path)
 
 ## 8. Comparison Harness
