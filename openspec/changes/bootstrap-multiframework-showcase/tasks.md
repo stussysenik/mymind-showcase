@@ -16,20 +16,20 @@
 
 ## 3. Cross-Cutting UX Contract (shared reference)
 - [x] 3.1 Write reference step state machine doc in coordinator (`docs/ux-step-contract.md`)
-- [ ] 3.2 Nuxt: GSAP composable `useStepFeedback` + visual step component
+- [x] 3.2 Nuxt: GSAP composable `useStepFeedback` + visual step component
 - [ ] 3.3 Redwood: GSAP `useStepFeedback` hook + step component
 - [ ] 3.4 Laravel (React/Inertia): GSAP hook + step component
 - [ ] 3.5 Next.js: retrofit GSAP step component onto existing mutations
 - [ ] 3.6 Wire step contract into save/enrich/delete/archive/search in each variant
 
 ## 4. Nuxt variant (1 → Tier 3)
-- [ ] 4.1 Card detail modal with inline edit + auto-save notes
-- [ ] 4.2 Trash + archive lifecycle (UI + endpoints)
-- [ ] 4.3 Spaces (list/create/show) wired to data
-- [ ] 4.4 Serendipity view (random + keyboard nav)
-- [ ] 4.5 Settings/theme + auth (signup) + guest mode
-- [ ] 4.6 Graph view (d3-force; canvas2d → Pixi WebGL → three 3D)
-- [ ] 4.7 Canvas/WebGL ambient layer on grid
+- [x] 4.1 Card detail modal with inline edit + auto-save notes
+- [x] 4.2 Trash + archive lifecycle (UI + endpoints)
+- [x] 4.3 Spaces (list/create/show) wired to data
+- [x] 4.4 Serendipity view (random + keyboard nav)
+- [x] 4.5 Settings/theme + auth (signup) + guest mode
+- [x] 4.6 Graph view (d3-force; canvas2d → Pixi WebGL → three 3D)
+- [x] 4.7 Canvas/WebGL ambient layer on grid
 - [ ] 4.8 Semantic search/similar (pgvector) + realtime enrichment progress
 - [ ] 4.9 Scrape + screenshot + platform-specific cards
 
@@ -55,7 +55,7 @@
 - [x] 8.1 `PARITY.md` matrix (variant × feature, live status)
 - [x] 8.2 `scripts/launch-all.sh` — start every variant on its port, skip missing
 - [x] 8.3 `BUILD-LOG.md` — append progress each unit for overnight resume
-- [ ] 8.4 Coordinator README linking all four variants + how to compare
+- [x] 8.4 Coordinator README linking all four variants + how to compare
 
 ## 9. Validation
 - [ ] 9.1 Each variant: typecheck/lint/build passes
